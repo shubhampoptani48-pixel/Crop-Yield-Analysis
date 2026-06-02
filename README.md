@@ -1,0 +1,1 @@
+This project analyzes the relationship between rainfall, fertilizer usage, temperature, and crop yield using Python and NumPy. The goal is to understand how agricultural factors influence crop production and to apply statistical techniques for data-driven insights.
